@@ -13,11 +13,11 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the rest of the application code
 COPY . .
 
-# Make port 8080 available to the world outside this container
-EXPOSE 8080
+# Make port 5001 available to the world outside this container
+EXPOSE 5001
 
 # Set environment variable for port
-ENV PORT=8080
+ENV PORT=5001
 
 # Run app.py when the container launches
 CMD ["python", "app.py"]
